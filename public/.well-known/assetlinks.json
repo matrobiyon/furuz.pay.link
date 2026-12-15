@@ -12,5 +12,13 @@
         "1B:0B:4E:86:8D:47:A8:51:E0:C8:A1:96:AB:A7:CB:B7:59:CC:BE:6C:50:ED:94:26:AD:9F:FD:9D:14:80:8B:52"
       ]
     }
+  },
+  {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "tj.furuz.pay.d",
+    "sha256_cert_fingerprints": ["10:B9:02:E9:92:0B:62:06:AC:28:AE:D7:16:1C:8A:EA:01:7E:81:4E:A3:75:E4:58:78:96:89:85:1E:11:30:91"]
   }
+}
 ]
