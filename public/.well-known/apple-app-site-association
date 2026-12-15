@@ -3,14 +3,17 @@
     "details": [
       {
         "appIDs": [
-          "474CXBBNZH.furuzpay.Furuz"
+          "474CXBBNZH.furuzTest.Furuz"
         ],
         "components": [
           {
             "/": "/home"
           },
           {
-            "/": "/pay"
+            "/": "/pay",
+            "?": {
+            "qr": "*"
+            }
           }
         ]
       }
